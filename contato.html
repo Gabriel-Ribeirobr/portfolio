@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entre em contato com Gabriel Ribeiro.">
+  <title>Contato | Gabriel Ribeiro</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gabriel Ribeiro</a>
+      <div class="nav-area">
+        <nav aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="contato.html" aria-current="page">Contato</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="theme-toggle" class="btn btn-outline btn-small" aria-pressed="false">Tema escuro</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contato</h1>
+    <p>Preencha o formulário abaixo. A validação é feita com JavaScript.</p>
+
+    <form id="contact-form" class="form" novalidate>
+      <div>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" autocomplete="name" required>
+        <p class="error" id="nome-error" aria-live="polite"></p>
+      </div>
+      <div>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <p class="error" id="email-error" aria-live="polite"></p>
+      </div>
+      <div>
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+        <p class="error" id="mensagem-error" aria-live="polite"></p>
+      </div>
+      <div>
+        <button type="submit" class="btn">Enviar</button>
+        <p class="success" id="form-feedback" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <section class="section" aria-labelledby="titulo-redes">
+      <h2 id="titulo-redes">Outros canais</h2>
+      <ul>
+        <li><a href="https://github.com/Gabriel-Ribeirobr">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/Gabriel De Araujo Ribeiro">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Gabriel Ribeiro. Feito com HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>

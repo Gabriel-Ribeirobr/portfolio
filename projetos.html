@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projetos de desenvolvimento web e jogos de Gabriel Ribeiro.">
+  <title>Projetos | Gabriel Ribeiro</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gabriel Ribeiro</a>
+      <div class="nav-area">
+        <nav aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="theme-toggle" class="btn btn-outline btn-small" aria-pressed="false">Tema escuro</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Projetos</h1>
+    <p>Use os filtros para ver projetos por categoria.</p>
+
+    <div class="filters" role="group" aria-label="Filtrar projetos">
+      <button type="button" class="btn btn-small" data-filter="todos" aria-pressed="true">Todos</button>
+      <button type="button" class="btn btn-small" data-filter="web" aria-pressed="false">Web</button>
+      <button type="button" class="btn btn-small" data-filter="jogos" aria-pressed="false">Jogos</button>
+      <button type="button" class="btn btn-small" data-filter="estudo" aria-pressed="false">Estudo</button>
+    </div>
+
+    <ul class="card-grid">
+      <li data-category="web">
+        <article class="card">
+          <h2>Site de portfólio</h2>
+          <p>Este site, feito com HTML, CSS e JavaScript e publicado no GitHub Pages.</p>
+          <span class="tag">Web</span>
+        </article>
+      </li>
+      <li data-category="jogos">
+        <article class="card">
+          <h2>Jogo em Bitsy</h2>
+          <p>Recriação de um clássico de labirinto usando o editor Bitsy, com arte própria.</p>
+          <span class="tag">Jogos</span>
+        </article>
+      </li>
+      <li data-category="estudo">
+        <article class="card">
+          <h2>Lista de tarefas</h2>
+          <p>Aplicação simples para praticar manipulação do DOM e eventos.</p>
+          <span class="tag">Estudo</span>
+        </article>
+      </li>
+      <li data-category="web">
+        <article class="card">
+          <h2>Página de receitas</h2>
+          <p>Layout responsivo com Grid, focado em semântica e acessibilidade.</p>
+          <span class="tag">Web</span>
+        </article>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Gabriel Ribeiro. Feito com HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
